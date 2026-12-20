@@ -1,0 +1,23 @@
+# ════════════════════════════════════════════════════════════════
+#  화면 기본 색 (Streamlit 테마)
+#  버튼·입력창·선택 표시 등 Streamlit이 직접 그리는 부분의 색입니다.
+#  app.py 위쪽 CSS의 :root 변수(--paper, --ink 등)와 짝을 맞춰 두었으니
+#  색을 바꿀 때는 두 곳을 함께 고치세요.
+#  기기 설정(라이트/다크)에 따라 아래 두 묶음 중 하나가 자동 적용됩니다.
+# ════════════════════════════════════════════════════════════════
+
+[theme.light]
+primaryColor = "#16181d"              # 먹색: 선택된 탭·주요 버튼
+backgroundColor = "#f6f3ec"           # 종이색 바탕
+secondaryBackgroundColor = "#ece8de"  # 입력창·눌린 면
+textColor = "#16181d"
+borderColor = "#dad5c8"
+linkColor = "#16181d"
+
+[theme.dark]
+primaryColor = "#eceef2"
+backgroundColor = "#131519"
+secondaryBackgroundColor = "#23272e"
+textColor = "#eceef2"
+borderColor = "#2e333c"
+linkColor = "#eceef2"
